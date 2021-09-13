@@ -1,4 +1,4 @@
-Model-based design provides an efficient approach for establishing a common framework for communication throughout the design process while supporting the development cycle (V-model). In model-based design of control systems, development is manifested in these four steps:
+Model-based design provides an efficient approach for establishing a common framework for communication throughout the design process while supporting the development cycle ([V-model](https://github.com/XinghuiTao/ai_control/blob/main/img/v-model.jpg)). In model-based design of control systems, development is manifested in these four steps:
 
 * modeling a plant,
 * analyzing and synthesizing a controller for the plant,
