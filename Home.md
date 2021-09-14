@@ -2,7 +2,8 @@
 
 This open book is about applying AI techniques (machine learning, deep learning and reinforcement learning) to UAV control systems.
 
-We focus on a Model-based approach: Model-based Design, Model-based Cotnrol and Model-based Reinforcement Learning.
+We use a Model-based approach: Model-based Design, Model-based Control and Model-based Reinforcement Learning.
+We focus on Robust control, which means we assume our model is imperfect.
 
 ROS & Gazebo and Matlab & Simulink are used to build models and simulations.
-DIJ Tello and Parrot Mambo drone are used for real-life applications. 
+DIJ Tello and Parrot Mambo drones are used for real-life experiments. 
