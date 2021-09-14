@@ -4,3 +4,4 @@ Model-based design provides an efficient approach for establishing a common fram
 * analyzing and synthesizing a controller for the plant,
 * simulating the plant and controller,
 * integrating all these phases by deploying the controller.
+* continue cycling through each of these steps until we have confidence in your model and your control system.
