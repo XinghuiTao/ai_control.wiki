@@ -1,5 +1,5 @@
 ## System
-* [Complex System](https://github.com/XinghuiTao/ai_control/wiki/System)
+* [Complex System](https://github.com/XinghuiTao/ai_control/wiki/Complex-System)
 * [System Identification](https://github.com/XinghuiTao/ai_control/wiki/System-Identification)
 
 ## Control
