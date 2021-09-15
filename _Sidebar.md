@@ -5,6 +5,7 @@
 
 ## Control
 * [Robust Control](https://github.com/XinghuiTao/ai_control/wiki/Robust-Control)
+* [Control System](https://github.com/XinghuiTao/ai_control/wiki/Control-System)
 
 ## Model-based
 * [Model-based Design](https://github.com/XinghuiTao/ai_control/wiki/Model-based-Desgin)
