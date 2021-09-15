@@ -8,5 +8,7 @@ A linear system: homogeneity (scale), superposition Sum) and time invariance (Sh
 ### Convolution
 Convolution gives us the ability to determine an LTI system’s response to any arbitrary input as long as we know the impulse response of the system.
 
+### Fourier transform
+
 ## Modern Control Theory
 State space is a time domain representation packaged in matrix form.
