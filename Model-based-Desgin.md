@@ -10,3 +10,5 @@ In model-based design, a lot of effort is put into creating very accurate mathem
 Without the model-based design approach, projects typically don’t find design errors until the system is mature enough to build prototype hardware and a physical test can be executed.
 
 When it comes to physical testing, model-based design can allow you to start testing hardware earlier in the project life cycle by using hardware-in-the-loop (HITL) testing.
+
+One purpose of testing is to verify that the real physical system behaves the way you need it toin an operational environment. This can be difficult to accomplish if the operational environment is hard to achieve.
