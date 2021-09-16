@@ -5,3 +5,5 @@ Model-based design provides an efficient approach for establishing a common fram
 * simulating the plant and controller,
 * integrating all these phases by deploying the controller.
 * continue cycling through each of these steps until we have confidence in your model and your control system.
+
+In model-based design, a lot of effort is put into creating very accurate mathematical models of the physical hardware and the environment in which it will operate. Building the model is typically done in parallel with the hardware and software engineers who are developing the system.
