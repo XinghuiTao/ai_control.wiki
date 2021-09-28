@@ -7,6 +7,7 @@
 * [Robust Control](https://github.com/XinghuiTao/ai_control/wiki/Robust-Control)
 * [Control System](https://github.com/XinghuiTao/ai_control/wiki/Control-System)
 * [Control Theory](https://github.com/XinghuiTao/ai_control/wiki/Control-Theory)
+* [Linear Quadratic Gaussian](https://github.com/XinghuiTao/ai_control/wiki/Linear-Quadratic-Gaussian)
 
 ## Model-based
 * [Model-based Design](https://github.com/XinghuiTao/ai_control/wiki/Model-based-Desgin)
